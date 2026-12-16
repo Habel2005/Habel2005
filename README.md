@@ -59,7 +59,7 @@ My journey started with tinkering in Linux environments and building cat games o
 | :--- | :--- | :--- |
 | **[Zentry (Sambashini)](https://github.com/Habel2005/Zentry/tree/new)** | Self-hosted Malayalam telephony agent. engineered for <2s latency. | Python, Phi-4, Whisper, RAG |
 | **[LearnQuest](https://github.com/Habel2005/LearnQuest)** | Micro-learning ecosystem utilizing LLM semantic splitting and spaced repetition. | Flutter, Dart |
-| **[ZERO Studio](https://github.com/Habel2005/ZERO-Digital-Creative-Studio)** | Production-grade Awwwards portfolio featuring kinetic cursor routing. | Three.js, GSAP, Next.js |
+| **[Quantum Arcade](https://github.com/Habel2005/ZERO-Digital-Creative-Studio)** | Twelve games in twelve HTML files. Each page owns its controls, game logic, styles and rendering. | Three.js, HTML |
 | **[Kolo](https://github.com/Habel2005/Kolo)** | Offline-first native Android prayer companion utilizing background coroutines. | Kotlin, XML |
 
 > **Log:** Additional system repositories and templates are indexed below.
